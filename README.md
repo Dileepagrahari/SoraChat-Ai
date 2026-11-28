@@ -206,6 +206,10 @@ See [docs/SECURITY.md](docs/SECURITY.md) for the full review and limitations.
 - Add rate limiting, account recovery, frontend automated tests, and operational
   monitoring before any public deployment.
 
+  <img width="1912" height="980" alt="Screenshot 2026-11-28 155720" src="https://github.com/user-attachments/assets/0ac19ec6-f959-4f41-afa8-e364783bb207" />
+  <img width="1893" height="1022" alt="Screenshot 2026-11-28 163100" src="https://github.com/user-attachments/assets/4ea47347-8ca4-494d-8ae4-fefa61ac0f51" />
+
+
 ## Official references
 
 - [Pydantic AI AG-UI integration](https://pydantic.dev/docs/ai/integrations/ui/ag-ui/)
