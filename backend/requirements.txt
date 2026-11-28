@@ -1,0 +1,5 @@
+fastapi>=0.115,<1
+pydantic-ai-slim[ag-ui,google]>=2,<3
+pydantic>=2.12,<3
+pydantic-settings>=2.6,<3
+uvicorn[standard]>=0.30,<1
